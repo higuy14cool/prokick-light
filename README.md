@@ -1,4 +1,4 @@
-# Pro Kick Light
+# ProKick Light
 
 A three-mode football game: **League Season 2** (V2), **Super League** (2v2) and **Friendly Matches** (Classic, Futsal or Penalties).
 

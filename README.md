@@ -6,7 +6,7 @@ Play: https://higuy14cool.github.io/prokick-light/
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the folder:
+Open `ProKickLight-Offline.html` directly for the single-file version, or serve this folder:
 
 ```bash
 python3 -m http.server 8000
@@ -14,7 +14,7 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000/.
 
-`ProKickLight-Offline.html` is a single-file build that works without a server. Rebuild it with `python3 tools/build-offline.py`.
+Rebuild the single-file version with `python3 tools/build-offline.py`.
 
 ## Controls
 

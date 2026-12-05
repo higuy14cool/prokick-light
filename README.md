@@ -1,6 +1,6 @@
 # ProKick Light
 
-A three-mode football game: **League Season 2** (V2), **Super League** (2v2) and **Friendly Matches** (Classic, Futsal or Penalties).
+A three-mode football game: **Bazel League Season** (V2), **2v2 Super League** and **Friendly Matches** (Classic, Futsal or Penalties).
 
 Play: https://higuy14cool.github.io/prokick-light/
 
